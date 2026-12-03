@@ -3,6 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "description": "SolidJS v2 + Vite+ monorepo starter",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "ready": "vp check && vp run -r test && vp run -r build",
