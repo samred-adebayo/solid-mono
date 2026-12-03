@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+@source '../../../packages/ui/src';
+
+@theme {
+  --font-sans: "OpenMono", ui-monospace, monospace;
+  --font-mono: "OpenMono", ui-monospace, monospace;
+  --font-heading: "OpenMono Kinky", "OpenMono", ui-monospace, monospace;
+}
+
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+  }
+}
