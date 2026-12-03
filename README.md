@@ -8,10 +8,24 @@ One app with nothing shared? Use [solid-plus](https://github.com/samred-adebayo/
 
 ```sh
 vp create github:samred-adebayo/solid-mono
-cd <name> && vp install
 ```
 
-Or click **Use this template** on GitHub. Then rename `name` in the root `package.json`.
+It asks a few things, then copies the repo (no git history), installs dependencies and formats:
+
+- **Target directory**: your project name, e.g. `my-app`.
+- **Package manager**: `pnpm`.
+- **Initialize a git repository?**: `Yes` installs the pre-commit hook. If you pick `No` and
+  run `git init` later, also run `vp hooks enable`.
+
+Then:
+
+```sh
+cd my-app
+vp run dev
+```
+
+Rename `name` in the root `package.json`. You can also click **Use this template** on GitHub, clone it and
+run `vp install`.
 
 ## Layout
 
